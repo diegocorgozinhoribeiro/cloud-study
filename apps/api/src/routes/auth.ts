@@ -20,10 +20,13 @@ const COOKIE_MAX_AGE = 1000 * 60 * 60 * 24 * 7
 function setSessionCookie(res: import('express').Response, userId: string) {
 	const secret = process.env.JWT_SECRET ?? 'dev-secret'
 	const token = jwt.sign({ sub: userId }, secret, { expiresIn: '7d' })
+	// Em prod (NODE_ENV=production) usamos sameSite=none + secure pra permitir
+	// que o cookie sirva entre o domínio do web e o da api (cross-site no Render).
+	const isProd = process.env.NODE_ENV === 'production'
 	res.cookie(COOKIE_NAME, token, {
 		httpOnly: true,
-		secure: process.env.COOKIE_SECURE === 'true',
-		sameSite: 'lax',
+		secure: isProd || process.env.COOKIE_SECURE === 'true',
+		sameSite: isProd ? 'none' : 'lax',
 		maxAge: COOKIE_MAX_AGE,
 		path: '/',
 	})
