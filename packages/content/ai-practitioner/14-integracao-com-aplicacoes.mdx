@@ -1,0 +1,172 @@
+---
+slug: integracao-com-aplicacoes
+title: "Integração com Aplicações"
+domain: "Domain 3 - Foundation Models"
+order: 14
+estimatedMinutes: 45
+summary: "IA útil é IA integrada. Este módulo trata de como conectar serviços de IA a aplicações, APIs, eventos, filas e componentes corporativos sem perder controle da arquitetura."
+---
+
+IA útil é IA integrada. Este módulo trata de como conectar serviços de IA a aplicações, APIs, eventos, filas e componentes corporativos sem perder controle da arquitetura.
+
+## Objetivo
+
+Entender como acoplar capacidades de IA a aplicações modernas na AWS usando padrões de integração síncrona, assíncrona e orientada a eventos.
+
+## Onde este tema aparece no AIF-C01
+
+- Conectar IA a APIs, filas, eventos e fluxos de negócio.
+- Entender padrões de backend para consumo de modelos.
+- Reconhecer implicações de latência, retries e observabilidade.
+
+
+## Serviços AWS principais
+
+| Serviço AWS | Papel no módulo | Como aparece na prova |
+| --- | --- | --- |
+| AWS Lambda | Backend leve para integração e orquestração. | Muito comum em arquiteturas serverless com IA. |
+| Amazon API Gateway | Camada de API para clientes e apps. | Forte em cenários web e mobile. |
+| Amazon EventBridge | Eventos e automação desacoplada. | Útil em workflows assíncronos. |
+| Amazon SQS | Fila para amortecer carga e desacoplar processamento. | Aparece quando a aplicação precisa resiliência e processamento em background. |
+
+## Conceitos essenciais
+
+### Integracao sincrona
+
+É a escolha natural quando o usuário espera resposta imediata: chat, resumo rápido, classificação instantânea. Ela exige cuidado com timeout, taxa de chamadas, formato de saída e experiência do usuário.
+
+### Integração assíncrona e orientada a eventos
+
+Quando a IA participa de fluxos demorados, como processamento de documento, enriquecimento de cadastro ou análise de lote, filas e eventos reduzem acoplamento e aumentam resiliência.
+
+### Camada de aplicação e controle
+
+É boa prática intermediar a IA com uma camada de aplicação que aplique autenticação, observabilidade, versionamento de prompt, transformação de dados e tratamento de falha. Isso melhora governança e reduz exposição direta do modelo.
+
+## Exemplo prático
+
+### Classificação de e-mails em background
+
+E-mails chegam, são colocados em fila, um backend os processa com IA, grava o resultado e envia evento para outro sistema. O usuário não precisa esperar a resposta em tempo real, então a arquitetura assíncrona traz mais robustez.
+
+## Raciocínio arquitetural
+
+### Fila como proteção operacional
+
+SQS ajuda a absorver picos, desacoplar o produtor do consumidor e permitir retries controlados. Em fluxos com IA, isso é útil quando o modelo tem latência variável ou quando o processamento não precisa ser imediato.
+
+### API bem desenhada simplifica consumo da IA
+
+API Gateway e Lambda podem expor uma interface consistente para o front-end, escondendo detalhes do modelo, do prompt, da base de conhecimento e das políticas internas.
+
+## Boas práticas
+
+- Use síncrono apenas quando a experiência realmente exigir resposta imediata.
+- Desacople tarefas longas com eventos e filas.
+- Padronize contratos de API e formatos de resposta.
+- Aplique retries e tratamento de exceção em pontos previsíveis.
+- Centralize observabilidade e controle na camada de aplicação.
+
+## Dicas de prova
+
+- SQS e EventBridge costumam aparecer quando o enunciado fala em resiliência e processamento em background.
+- API Gateway + Lambda é combinação clássica para expor IA de forma controlada.
+- Integração bem feita protege o modelo e melhora governança.
+- Síncrono não é obrigatório só porque existe usuário humano no fluxo.
+
+## Armadilhas comuns
+
+- Forçar tudo para fluxo síncrono e degradar experiência ou custo.
+- Expor o modelo diretamente sem autenticação, validação e logging.
+- Ignorar retries e idempotência em processos assíncronos.
+- Acoplar demais a aplicação ao comportamento interno do modelo.
+
+## Resumo para revisão
+
+- Integração é parte central da solução de IA.
+- Síncrono atende experiência imediata; assíncrono atende robustez e lote.
+- Lambda, API Gateway, EventBridge e SQS são peças-chave.
+- A camada de aplicação protege a solução e organiza contratos.
+- Resiliência importa também em IA.
+
+## Próximos passos
+
+- Resolva as questões do módulo antes de seguir.
+- Revise os flashcards como revisão espaçada.
+- Consulte o lab para consolidar a parte prática.
+- Revisão complementar: [Módulo 13 — Serviços de IA da AWS](../13-Servicos-de-IA-da-AWS/README.md).
+- Continue para [Módulo 15 — Boas Práticas e Otimização](../15-Boas-Praticas-e-Otimizacao/README.md).
+
+## Cheatsheet
+
+> Revisão rápida pensada para a reta final do exame AWS Certified AI Practitioner.
+
+## Visão rápida
+
+| Tópico | O que lembrar | Armadilha de prova |
+| --- | --- | --- |
+| API Gateway + Lambda | Exposição controlada de IA via API. | Não expor chamada direta ao modelo sem mediação. |
+| SQS | Fila para desacoplamento e processamento em background. | Não usar quando a latência imediata é requisito central. |
+| EventBridge | Integração orientada a eventos. | Não confundir com fila de trabalho. |
+| Retry | Importante em falhas transitórias. | Sem cuidado pode duplicar efeito em processos não idempotentes. |
+
+## Regras práticas
+
+- Use síncrono apenas quando a experiência realmente exigir resposta imediata.
+- Desacople tarefas longas com eventos e filas.
+- Padronize contratos de API e formatos de resposta.
+- Aplique retries e tratamento de exceção em pontos previsíveis.
+
+## Gatilhos de memorização
+
+- Tempo real? síncrono. Processo longo? fila ou evento.
+- Camada de app organiza e protege a IA.
+
+## Casos de uso
+
+## Caso 1 — Classificacao de documentos em lote
+
+**Cenário:** Uma empresa recebe PDFs em massa e aceita processamento em segundo plano.
+
+**Arquitetura sugerida:** S3 + fila + backend de processamento + armazenamento do resultado.
+
+**Por que essa escolha faz sentido:** Resiliência e desacoplamento são mais importantes que resposta imediata.
+
+**Armadilha de prova associada:** Implementar tudo como chamada síncrona.
+
+## Caso 2 — Chat de atendimento interno
+
+**Cenário:** O usuário espera resposta em poucos segundos.
+
+**Arquitetura sugerida:** API síncrona com backend controlado, observabilidade e fallback.
+
+**Por que essa escolha faz sentido:** Experiência interativa pede desenho de baixa latência.
+
+**Armadilha de prova associada:** Enviar o usuário para fluxo assíncrono sem necessidade.
+
+## Lab prático
+
+## Escolhendo o padrão de integração correto
+
+Praticar a decisão entre síncrono, assíncrono e orientado a eventos.
+
+## Pré-requisitos
+
+- Conhecer Lambda, API Gateway, SQS e EventBridge conceitualmente.
+
+## Passo a passo
+
+1. Escreva três casos: chatbot, processamento de contratos e enriquecimento de cadastro.
+2. Escolha para cada um o padrão de integração principal.
+3. Anote latência esperada, resiliência necessária e custo operacional.
+4. Defina onde a observabilidade entra no desenho.
+5. Revise se o padrão escolhido combina com a experiência do usuário.
+
+## O que observar
+
+- O mesmo modelo pode ser usado em integrações diferentes, dependendo do caso.
+- A arquitetura certa depende do comportamento esperado do fluxo.
+
+## Custos e limpeza
+
+- Lab conceitual, sem custo obrigatório.

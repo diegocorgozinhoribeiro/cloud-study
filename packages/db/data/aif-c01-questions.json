@@ -1,0 +1,916 @@
+{
+  "questions": [
+    {
+      "question": "Em um cenário com base documental que muda semanalmente, qual abordagem é mais adequada para respostas atualizadas?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "RAG com recuperação de contexto"
+        },
+        {
+          "letter": "B",
+          "text": "Fine-tuning a cada atualização"
+        },
+        {
+          "letter": "C",
+          "text": "Remoção de logs de auditoria"
+        },
+        {
+          "letter": "D",
+          "text": "Substituir IAM por Guardrails"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "RAG separa conhecimento dinâmico do treinamento do modelo, reduzindo custo e tempo de atualização.",
+      "domain": "generative-ai",
+      "number": 1,
+      "source": "aquecimento"
+    },
+    {
+      "question": "Qual serviço AWS é mais indicado para aplicar políticas de conteúdo em apps GenAI com Bedrock?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "AWS KMS"
+        },
+        {
+          "letter": "B",
+          "text": "Amazon Bedrock Guardrails"
+        },
+        {
+          "letter": "C",
+          "text": "Amazon Route 53"
+        },
+        {
+          "letter": "D",
+          "text": "Amazon CloudFront"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Guardrails controla temas e padrões de conteúdo em entradas e saídas de aplicações generativas.",
+      "domain": "generative-ai",
+      "number": 2,
+      "source": "aquecimento"
+    },
+    {
+      "question": "Para identificar dados sensíveis em buckets S3, qual serviço é o mais aderente?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amazon Macie"
+        },
+        {
+          "letter": "B",
+          "text": "Amazon Rekognition"
+        },
+        {
+          "letter": "C",
+          "text": "Amazon Polly"
+        },
+        {
+          "letter": "D",
+          "text": "Amazon SQS"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Amazon Macie foi desenhado para descoberta e classificação de dados sensíveis no S3.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 3,
+      "source": "aquecimento"
+    },
+    {
+      "question": "Em inferência com tráfego imprevisível, qual decisão tende a reduzir custo ocioso?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Manter capacidade máxima fixa"
+        },
+        {
+          "letter": "B",
+          "text": "Usar modelo maior por padrão"
+        },
+        {
+          "letter": "C",
+          "text": "Inferência elástica sob demanda"
+        },
+        {
+          "letter": "D",
+          "text": "Aumentar contexto sempre"
+        }
+      ],
+      "correctLetters": [
+        "C"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Capacidade elástica evita custo parado quando a carga é intermitente.",
+      "domain": "fundamentos-ia-ml",
+      "number": 4,
+      "source": "aquecimento"
+    },
+    {
+      "question": "Qual par de serviços atende melhor à proteção de segredos e criptografia de dados?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Secrets Manager + AWS KMS"
+        },
+        {
+          "letter": "B",
+          "text": "CloudFront + Route 53"
+        },
+        {
+          "letter": "C",
+          "text": "Textract + Comprehend"
+        },
+        {
+          "letter": "D",
+          "text": "Budgets + Cost Explorer"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Secrets Manager protege credenciais; KMS gerencia chaves para criptografia de dados.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 5,
+      "source": "aquecimento"
+    },
+    {
+      "question": "Em IA responsável para decisões sensíveis, qual prática é prioritária?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Revisão humana em decisões críticas"
+        },
+        {
+          "letter": "B",
+          "text": "Automação irrestrita"
+        },
+        {
+          "letter": "C",
+          "text": "Desativar trilhas de auditoria"
+        },
+        {
+          "letter": "D",
+          "text": "Aumentar temperatura para diversificar respostas"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Human-in-the-loop reduz risco em cenários de alto impacto e melhora governança.",
+      "domain": "fundamentos-ia-ml",
+      "number": 6,
+      "source": "aquecimento"
+    },
+    {
+      "question": "Quando o enunciado pede \"menor esforço operacional\" para GenAI, qual direção costuma ser mais adequada?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Serviço gerenciado"
+        },
+        {
+          "letter": "B",
+          "text": "Infraestrutura autogerida completa"
+        },
+        {
+          "letter": "C",
+          "text": "Treino distribuído próprio"
+        },
+        {
+          "letter": "D",
+          "text": "Pipeline MLOps customizado do zero"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "No nível AI Practitioner, \"menor esforço operacional\" normalmente aponta para serviços gerenciados.",
+      "domain": "fundamentos-ia-ml",
+      "number": 1,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Embeddings são usados principalmente para:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gerar áudio"
+        },
+        {
+          "letter": "B",
+          "text": "Recuperação semântica"
+        },
+        {
+          "letter": "C",
+          "text": "Gerar DNS"
+        },
+        {
+          "letter": "D",
+          "text": "Criptografar buckets"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Embeddings convertem texto em vetores para busca por similaridade semântica.",
+      "domain": "generative-ai",
+      "number": 2,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Qual serviço é mais associado à extração de formulários em PDF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Textract"
+        },
+        {
+          "letter": "B",
+          "text": "Personalize"
+        },
+        {
+          "letter": "C",
+          "text": "Kinesis"
+        },
+        {
+          "letter": "D",
+          "text": "CloudFormation"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Textract extrai texto estruturado, formulários e tabelas de documentos.",
+      "domain": "foundation-models-aplicacoes",
+      "number": 3,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Qual controle é mais alinhado para trilha de auditoria de ações?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IAM"
+        },
+        {
+          "letter": "B",
+          "text": "CloudTrail"
+        },
+        {
+          "letter": "C",
+          "text": "Route 53"
+        },
+        {
+          "letter": "D",
+          "text": "WAF"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "CloudTrail registra eventos de API e ações para auditoria e conformidade.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 4,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Para limitar saída inadequada de um assistente Bedrock, você deve priorizar:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Guardrails"
+        },
+        {
+          "letter": "B",
+          "text": "NAT Gateway"
+        },
+        {
+          "letter": "C",
+          "text": "EBS"
+        },
+        {
+          "letter": "D",
+          "text": "ELB"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Guardrails aplica política de conteúdo em prompts e respostas.",
+      "domain": "generative-ai",
+      "number": 5,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Quando a questão destaca \"dados sensíveis\" e \"chaves\", o serviço esperado é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "KMS"
+        },
+        {
+          "letter": "B",
+          "text": "EventBridge"
+        },
+        {
+          "letter": "C",
+          "text": "SES"
+        },
+        {
+          "letter": "D",
+          "text": "ECS"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "KMS é o serviço central para gestão de chaves criptográficas na AWS.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 6,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Em perguntas sobre recomendação personalizada de produtos, qual serviço costuma ser o alvo?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amazon Personalize"
+        },
+        {
+          "letter": "B",
+          "text": "Amazon Athena"
+        },
+        {
+          "letter": "C",
+          "text": "AWS Backup"
+        },
+        {
+          "letter": "D",
+          "text": "AWS Glue DataBrew"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Personalize é serviço dedicado para recomendações baseadas em comportamento e perfil.",
+      "domain": "foundation-models-aplicacoes",
+      "number": 7,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Em caso de uso com baixa latência e custo controlado, a prática inicial recomendada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Começar com modelo menor e medir qualidade"
+        },
+        {
+          "letter": "B",
+          "text": "Sempre usar o maior modelo disponível"
+        },
+        {
+          "letter": "C",
+          "text": "Ignorar observabilidade"
+        },
+        {
+          "letter": "D",
+          "text": "Aumentar temperatura para tudo"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Escolha progressiva de modelo reduz custo e latência sem sacrificar qualidade quando validada por métricas.",
+      "domain": "fundamentos-ia-ml",
+      "number": 8,
+      "source": "simulado-1"
+    },
+    {
+      "question": "Quando o enunciado pede \"menor esforço operacional\" para GenAI, qual direção costuma ser mais adequada?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Serviço gerenciado"
+        },
+        {
+          "letter": "B",
+          "text": "Infraestrutura autogerida completa"
+        },
+        {
+          "letter": "C",
+          "text": "Treino distribuído próprio"
+        },
+        {
+          "letter": "D",
+          "text": "Pipeline MLOps customizado do zero"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "No nível AI Practitioner, \"menor esforço operacional\" normalmente aponta para serviços gerenciados.",
+      "domain": "fundamentos-ia-ml",
+      "number": 9,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Embeddings são usados principalmente para:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gerar áudio"
+        },
+        {
+          "letter": "B",
+          "text": "Recuperação semântica"
+        },
+        {
+          "letter": "C",
+          "text": "Gerar DNS"
+        },
+        {
+          "letter": "D",
+          "text": "Criptografar buckets"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Embeddings convertem texto em vetores para busca por similaridade semântica.",
+      "domain": "generative-ai",
+      "number": 10,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Qual serviço é mais associado à extração de formulários em PDF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Textract"
+        },
+        {
+          "letter": "B",
+          "text": "Personalize"
+        },
+        {
+          "letter": "C",
+          "text": "Kinesis"
+        },
+        {
+          "letter": "D",
+          "text": "CloudFormation"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Textract extrai texto estruturado, formulários e tabelas de documentos.",
+      "domain": "foundation-models-aplicacoes",
+      "number": 11,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Qual controle é mais alinhado para trilha de auditoria de ações?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "IAM"
+        },
+        {
+          "letter": "B",
+          "text": "CloudTrail"
+        },
+        {
+          "letter": "C",
+          "text": "Route 53"
+        },
+        {
+          "letter": "D",
+          "text": "WAF"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "CloudTrail registra eventos de API e ações para auditoria e conformidade.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 12,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Para limitar saída inadequada de um assistente Bedrock, você deve priorizar:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Guardrails"
+        },
+        {
+          "letter": "B",
+          "text": "NAT Gateway"
+        },
+        {
+          "letter": "C",
+          "text": "EBS"
+        },
+        {
+          "letter": "D",
+          "text": "ELB"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Guardrails aplica política de conteúdo em prompts e respostas.",
+      "domain": "generative-ai",
+      "number": 13,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Quando a questão destaca \"dados sensíveis\" e \"chaves\", o serviço esperado é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "KMS"
+        },
+        {
+          "letter": "B",
+          "text": "EventBridge"
+        },
+        {
+          "letter": "C",
+          "text": "SES"
+        },
+        {
+          "letter": "D",
+          "text": "ECS"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "KMS é o serviço central para gestão de chaves criptográficas na AWS.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 14,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Em perguntas sobre recomendação personalizada de produtos, qual serviço costuma ser o alvo?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amazon Personalize"
+        },
+        {
+          "letter": "B",
+          "text": "Amazon Athena"
+        },
+        {
+          "letter": "C",
+          "text": "AWS Backup"
+        },
+        {
+          "letter": "D",
+          "text": "AWS Glue DataBrew"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Personalize é serviço dedicado para recomendações baseadas em comportamento e perfil.",
+      "domain": "foundation-models-aplicacoes",
+      "number": 15,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Em caso de uso com baixa latência e custo controlado, a prática inicial recomendada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Começar com modelo menor e medir qualidade"
+        },
+        {
+          "letter": "B",
+          "text": "Sempre usar o maior modelo disponível"
+        },
+        {
+          "letter": "C",
+          "text": "Ignorar observabilidade"
+        },
+        {
+          "letter": "D",
+          "text": "Aumentar temperatura para tudo"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Escolha progressiva de modelo reduz custo e latência sem sacrificar qualidade quando validada por métricas.",
+      "domain": "fundamentos-ia-ml",
+      "number": 16,
+      "source": "simulado-2"
+    },
+    {
+      "question": "Em uma questão que contrasta RAG e fine-tuning para base documental dinâmica, a melhor escolha tende a ser:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fine-tuning recorrente"
+        },
+        {
+          "letter": "B",
+          "text": "RAG com base vetorial"
+        },
+        {
+          "letter": "C",
+          "text": "Sem fonte de contexto"
+        },
+        {
+          "letter": "D",
+          "text": "Prompt único fixo"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "RAG favorece atualização contínua de conhecimento sem retrain frequente.",
+      "domain": "generative-ai",
+      "number": 17,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Qual serviço combina melhor com análise de sentimento e entidades em texto?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Comprehend"
+        },
+        {
+          "letter": "B",
+          "text": "Rekognition"
+        },
+        {
+          "letter": "C",
+          "text": "Textract"
+        },
+        {
+          "letter": "D",
+          "text": "Polly"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Comprehend é o serviço de NLP gerenciado da AWS para tarefas de entendimento textual.",
+      "domain": "foundation-models-aplicacoes",
+      "number": 18,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Para expor segredo de API ao app com menor risco, você deve:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Embutir no código"
+        },
+        {
+          "letter": "B",
+          "text": "Armazenar em Secrets Manager"
+        },
+        {
+          "letter": "C",
+          "text": "Salvar em variável local sem proteção"
+        },
+        {
+          "letter": "D",
+          "text": "Publicar no S3 público"
+        }
+      ],
+      "correctLetters": [
+        "B"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Secrets Manager centraliza controle, rotação e acesso seguro a segredos.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 19,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Qual prática reduz alucinação em assistentes corporativos?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Grounding com fontes confiáveis"
+        },
+        {
+          "letter": "B",
+          "text": "Remover contexto documental"
+        },
+        {
+          "letter": "C",
+          "text": "Desabilitar validação humana sempre"
+        },
+        {
+          "letter": "D",
+          "text": "Ignorar avaliação de saída"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Grounding em fontes verificáveis melhora factualidade e consistência.",
+      "domain": "fundamentos-ia-ml",
+      "number": 20,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Para detectar dados sensíveis em S3 de forma gerenciada, qual serviço é esperado?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Macie"
+        },
+        {
+          "letter": "B",
+          "text": "DynamoDB"
+        },
+        {
+          "letter": "C",
+          "text": "ECR"
+        },
+        {
+          "letter": "D",
+          "text": "SNS"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Macie automatiza descoberta/classificação de dados sensíveis em buckets.",
+      "domain": "seguranca-compliance-governanca",
+      "number": 21,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Em responsabilidade de IA, o que fortalece accountability?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Logs e critérios de revisão humana"
+        },
+        {
+          "letter": "B",
+          "text": "Exclusão de auditoria"
+        },
+        {
+          "letter": "C",
+          "text": "Acesso irrestrito por conveniência"
+        },
+        {
+          "letter": "D",
+          "text": "Sem versionamento de prompt"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Rastreabilidade e governança de decisão são pilares de responsible AI.",
+      "domain": "ia-responsavel",
+      "number": 22,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Para caso de uso de OCR em documentos financeiros, qual opção tende a ser mais direta?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Textract"
+        },
+        {
+          "letter": "B",
+          "text": "Bedrock Guardrails"
+        },
+        {
+          "letter": "C",
+          "text": "Neptune"
+        },
+        {
+          "letter": "D",
+          "text": "CloudWatch Logs"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "Textract resolve extração de campos e tabelas de documentos digitalizados.",
+      "domain": "foundation-models-aplicacoes",
+      "number": 23,
+      "source": "mini-dominio"
+    },
+    {
+      "question": "Em prova de AI Practitioner, quando duas opções funcionam, a melhor costuma ser:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A mais gerenciada e aderente ao enunciado"
+        },
+        {
+          "letter": "B",
+          "text": "A mais complexa tecnicamente"
+        },
+        {
+          "letter": "C",
+          "text": "A mais customizada sem necessidade"
+        },
+        {
+          "letter": "D",
+          "text": "A de maior custo"
+        }
+      ],
+      "correctLetters": [
+        "A"
+      ],
+      "multipleAnswers": false,
+      "explanation": "A AWS tende a valorizar simplicidade operacional e ajuste claro ao requisito.",
+      "domain": "fundamentos-ia-ml",
+      "number": 24,
+      "source": "mini-dominio"
+    }
+  ],
+  "flashcards": [
+    {
+      "number": 1,
+      "front": "Estrategia da primeira passada no simulado?",
+      "back": "Resolver rapido o que domina e marcar duvidas."
+    },
+    {
+      "number": 2,
+      "front": "Eliminacao de alternativas funciona como?",
+      "back": "Excluir opcoes que violam o requisito do cenario."
+    },
+    {
+      "number": 3,
+      "front": "Duas alternativas parecem corretas. E agora?",
+      "back": "Escolher a mais especifica ao problema descrito."
+    },
+    {
+      "number": 4,
+      "front": "Para que manter caderno de erros?",
+      "back": "Atacar padroes de falha recorrentes."
+    },
+    {
+      "number": 5,
+      "front": "Sinal de escolha por palavra-chave?",
+      "back": "Servico familiar escolhido sem validar contexto."
+    },
+    {
+      "number": 6,
+      "front": "Como gerir tempo na prova?",
+      "back": "Checkpoint por bloco de questoes."
+    },
+    {
+      "number": 7,
+      "front": "Revisao de reta final deve focar em?",
+      "back": "Erros recorrentes e servicos confundiveis."
+    },
+    {
+      "number": 8,
+      "front": "Regra para questoes de GenAI?",
+      "back": "Separar problema de modelo, dados e governanca."
+    }
+  ]
+}

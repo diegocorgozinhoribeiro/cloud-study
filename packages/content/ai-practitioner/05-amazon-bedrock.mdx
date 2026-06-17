@@ -1,0 +1,178 @@
+---
+slug: amazon-bedrock
+title: "Amazon Bedrock"
+domain: "Domain 3 - Foundation Models"
+order: 5
+estimatedMinutes: 60
+summary: "Amazon Bedrock é o eixo mais importante da certificação para IA generativa na AWS. O exame cobra o que ele resolve, quando usá-lo e como integrá-lo com segurança e governança."
+---
+
+Amazon Bedrock é o eixo mais importante da certificação para IA generativa na AWS. O exame cobra o que ele resolve, quando usá-lo e como integrá-lo com segurança e governança.
+
+## Objetivo
+
+Dominar o papel do Bedrock como plataforma gerenciada para foundation models, incluindo Knowledge Bases, Guardrails, Agents e critérios de escolha frente a SageMaker AI ou infraestrutura própria.
+
+## Onde este tema aparece no AIF-C01
+
+- Consumir modelos fundacionais sem gerenciar infraestrutura.
+- Entender Knowledge Bases, Guardrails e Agents.
+- Relacionar Bedrock com custo, latência, segurança e rapidez de entrega.
+
+
+## Serviços AWS principais
+
+| Serviço AWS | Papel no módulo | Como aparece na prova |
+| --- | --- | --- |
+| Amazon Bedrock | Camada principal de acesso a modelos fundacionais por API. | Serviço central do blueprint de GenAI. |
+| Bedrock Knowledge Bases | Grounding gerenciado para RAG. | Aparece quando o enunciado fala em responder com base em documentos. |
+| Bedrock Guardrails | Controles de segurança e política sobre entrada e saída. | Importante em cenários de responsible AI e segurança. |
+| Bedrock Agents | Orquestração de ações e uso de ferramentas por aplicações generativas. | Útil quando o modelo precisa executar etapas além de responder texto. |
+
+## Conceitos essenciais
+
+### Bedrock como camada gerenciada
+
+Bedrock abstrai o esforço de hospedar e escalar foundation models. Em vez de operar clusters, endpoints e capacidade de GPU, o time consome modelos por APIs e recursos gerenciados. Isso acelera experimentação, prototipagem e entrada em produção.
+
+### Knowledge Bases, Guardrails e Agents
+
+Knowledge Bases ajudam a conectar documentos e recuperação contextual. Guardrails aplicam políticas sobre conteúdo, tópicos proibidos, linguagem sensível e PII. Agents permitem que o modelo acione ferramentas e execute ações em sistemas conectados, ampliando a utilidade da aplicação.
+
+### Quando Bedrock aparece como melhor resposta
+
+Quando o enunciado prioriza simplicidade operacional, rapidez para usar FMs, integração com recursos gerenciados da AWS e redução do esforço de infraestrutura. Se a pergunta pede treinar modelos muito específicos do zero, a discussão muda para SageMaker AI.
+
+## Exemplo prático
+
+### Assistente interno com base de conhecimento e proteção de saída
+
+Uma empresa quer um assistente para responder perguntas sobre procedimentos internos, mas precisa bloquear vazamento de PII e manter as respostas dentro de tópicos permitidos. Uma arquitetura com Bedrock Knowledge Bases e Guardrails atende esse desenho com baixo esforço operacional.
+
+```
+Usuário -> aplicação -> Bedrock Guardrails -> Knowledge Base -> modelo -> resposta filtrada
+```
+
+## Raciocínio arquitetural
+
+### Bedrock vs infraestrutura própria
+
+Hospedar um modelo diretamente em infraestrutura própria aumenta controle, mas também aumenta operação, custo fixo e complexidade. Em prova, se não houver exigência explícita de customização profunda da camada de modelo, Bedrock tende a ser mais consistente com a filosofia managed-first da AWS.
+
+### Guardrails complementam, não substituem, segurança
+
+Guardrails ajudam no conteúdo gerado e na experiência da aplicação, mas não substituem IAM, criptografia, logs, segregação de dados e revisão humana. O exame pode explorar essa diferença.
+
+## Boas práticas
+
+- Use Bedrock quando a prioridade for consumir FMs rapidamente com governança gerenciada.
+- Aplique Guardrails para reduzir respostas fora de política e exposição indevida.
+- Conecte Knowledge Bases a fontes documentais controladas e atualizadas.
+- Monitore custo por token, latência e taxas de erro.
+- Separe permissões de desenvolvimento, teste e produção.
+
+## Dicas de prova
+
+- Bedrock = consumo gerenciado de FMs; SageMaker AI = ciclo de ML mais customizado.
+- Knowledge Bases aparecem quando o problema fala em documentos internos.
+- Guardrails controlam conteúdo, mas não fazem IAM nem KMS.
+- Agents entram quando o enunciado pede ação, fluxo ou uso de ferramenta.
+
+## Armadilhas comuns
+
+- Confundir Guardrails com controle de acesso de identidade.
+- Assumir que Knowledge Base substitui a curadoria dos documentos fonte.
+- Usar Bedrock Agents sem pensar em observabilidade e validação do fluxo.
+- Ignorar custo de inferência e tamanho de contexto.
+
+## Resumo para revisão
+
+- Bedrock entrega FMs por API com baixa carga operacional.
+- Knowledge Bases conectam grounding e recuperação.
+- Guardrails ajudam na política de conteúdo.
+- Agents ampliam a aplicação com ações e ferramentas.
+- O exame valoriza Bedrock como caminho natural para GenAI gerenciada na AWS.
+
+## Próximos passos
+
+- Resolva as questões do módulo antes de seguir.
+- Revise os flashcards como revisão espaçada.
+- Consulte o lab para consolidar a parte prática.
+- Revisão complementar: [Módulo 04 — Modelos Fundacionais e LLMs](../04-Modelos-Fundacionais-e-LLMs/README.md).
+- Continue para [Módulo 06 — Amazon SageMaker AI](../06-Amazon-SageMaker/README.md).
+
+## Cheatsheet
+
+> Revisão rápida pensada para a reta final do exame AWS Certified AI Practitioner.
+
+## Visão rápida
+
+| Tópico | O que lembrar | Armadilha de prova |
+| --- | --- | --- |
+| Bedrock | Camada gerenciada para FMs. | Não confundir com treino customizado completo. |
+| Knowledge Bases | Grounding/RAG gerenciado. | Não substitui governança de documentos. |
+| Guardrails | Política de entrada e saída. | Não é IAM. |
+| Agents | Orquestram tarefas e ferramentas. | Não dispensam validação do fluxo. |
+
+## Regras práticas
+
+- Use Bedrock quando a prioridade for consumir FMs rapidamente com governança gerenciada.
+- Aplique Guardrails para reduzir respostas fora de política e exposição indevida.
+- Conecte Knowledge Bases a fontes documentais controladas e atualizadas.
+- Monitore custo por token, latência e taxas de erro.
+
+## Gatilhos de memorização
+
+- Bedrock acelera uso de FM; Guardrails disciplinam; KB fundamenta; Agents executam.
+- Governança de conteúdo não elimina governança de acesso.
+
+## Casos de uso
+
+## Caso 1 — Assistente de suporte interno
+
+**Cenário:** A empresa quer respostas com base em base documental e filtro de temas proibidos.
+
+**Arquitetura sugerida:** Bedrock com Knowledge Bases e Guardrails.
+
+**Por que essa escolha faz sentido:** Une grounding e política de conteúdo na mesma solução gerenciada.
+
+**Armadilha de prova associada:** Escolher somente um modelo sem pensar no contexto e nos controles.
+
+## Caso 2 — Automação com chamadas de sistema
+
+**Cenário:** Um bot precisa consultar status de pedido e abrir chamado quando necessário.
+
+**Arquitetura sugerida:** Aplicação com Bedrock Agents ou camada de orquestração equivalente, conectada a APIs internas.
+
+**Por que essa escolha faz sentido:** O caso exige responder e também executar ações em sistemas externos.
+
+**Armadilha de prova associada:** Assumir que geração textual sozinha resolve todo o fluxo.
+
+## Lab prático
+
+## Mapa de capacidade do Bedrock
+
+Organizar mentalmente os blocos do serviço e quando cada um entra na arquitetura.
+
+## Pré-requisitos
+
+- Ler os módulos 02, 04 e 05.
+- Opcional: acesso à console do Bedrock.
+
+## Passo a passo
+
+1. Liste um caso de uso de pergunta e resposta com documentos internos.
+2. Mapeie onde entrariam modelo, Knowledge Base, Guardrails e logs.
+3. Identifique quais permissões IAM seriam necessárias.
+4. Defina quais respostas precisariam de revisão humana.
+5. Anote onde o custo cresce: contexto, tokens e frequência de chamadas.
+
+## O que observar
+
+- Bedrock resolve a camada de FM, mas a aplicação ainda precisa arquitetura completa ao redor.
+- Knowledge Bases e Guardrails respondem a problemas diferentes.
+
+## Custos e limpeza
+
+- Se criar recursos na conta, remova-os após o teste.
+- Não use dados sensíveis sem política e aprovação adequadas.

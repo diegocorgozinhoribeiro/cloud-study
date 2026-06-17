@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "description": "Questões extras do AIF-C01. Adicione novos objetos no array 'questions' e rode 'pnpm db:seed' (ou 'node scripts/add-questions.mjs') para popular.",
+    "domains_validos": [
+      "fundamentos-ia-ml",
+      "generative-ai",
+      "foundation-models-aplicacoes",
+      "ia-responsavel",
+      "seguranca-compliance-governanca"
+    ],
+    "difficulty_validas": ["easy", "medium", "hard"],
+    "campos_obrigatorios": ["question", "options", "correctLetters", "explanation", "domain"],
+    "exemplo_multiplas_respostas": {
+      "question": "Quais são controles aplicáveis a workloads de GenAI? (escolha duas)",
+      "options": [
+        { "letter": "A", "text": "Bedrock Guardrails" },
+        { "letter": "B", "text": "IAM com least privilege" },
+        { "letter": "C", "text": "Aumentar temperatura do modelo" },
+        { "letter": "D", "text": "Remover logs do CloudTrail" }
+      ],
+      "correctLetters": ["A", "B"],
+      "multipleAnswers": true,
+      "explanation": "Guardrails controlam conteúdo e IAM controla acesso. As outras são anti-padrões.",
+      "domain": "seguranca-compliance-governanca",
+      "difficulty": "medium"
+    }
+  },
+  "questions": [
+    {
+      "question": "Em uma aplicação de assistente jurídico que precisa responder com base em jurisprudência atualizada semanalmente, qual serviço gerenciado da AWS é mais adequado?",
+      "options": [
+        { "letter": "A", "text": "Bedrock Knowledge Bases" },
+        { "letter": "B", "text": "SageMaker Training Jobs com fine-tuning diário" },
+        { "letter": "C", "text": "Amazon Comprehend Custom" },
+        { "letter": "D", "text": "Lex com intents fixos" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "Knowledge Bases entregam RAG gerenciado, ideal para conhecimento que muda com frequência. Fine-tuning seria caro e lento. Comprehend Custom não resolve QA generativo. Lex é chatbot de intents, não RAG.",
+      "domain": "foundation-models-aplicacoes",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Bedrock Guardrails podem aplicar quais tipos de filtros? (escolha duas)",
+      "options": [
+        { "letter": "A", "text": "Bloqueio de tópicos específicos" },
+        { "letter": "B", "text": "Filtragem de PII" },
+        { "letter": "C", "text": "Controle de IAM em nível de bucket" },
+        { "letter": "D", "text": "Criptografia de dados em repouso" }
+      ],
+      "correctLetters": ["A", "B"],
+      "multipleAnswers": true,
+      "explanation": "Guardrails atuam em conteúdo: bloqueiam tópicos, filtram PII, controlam linguagem sensível. IAM e KMS são serviços de identidade e criptografia, distintos de Guardrails.",
+      "domain": "ia-responsavel",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Qual serviço AWS é mais adequado para um chatbot empresarial que precisa se conectar a SharePoint, Confluence e S3 de uma só vez?",
+      "options": [
+        { "letter": "A", "text": "Amazon Q Business" },
+        { "letter": "B", "text": "Lex v2" },
+        { "letter": "C", "text": "Bedrock direto via API" },
+        { "letter": "D", "text": "Comprehend" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "Amazon Q Business é o chatbot empresarial gerenciado que conecta a 40+ fontes corporativas com o mínimo de código. Lex foca em intents, Bedrock requer construção própria, Comprehend é NLP.",
+      "domain": "foundation-models-aplicacoes",
+      "difficulty": "easy"
+    },
+    {
+      "question": "O que melhor descreve a diferença entre fine-tuning e RAG?",
+      "options": [
+        { "letter": "A", "text": "Fine-tuning ajusta pesos; RAG injeta contexto em runtime" },
+        { "letter": "B", "text": "Fine-tuning é sempre mais barato" },
+        { "letter": "C", "text": "RAG substitui a necessidade de IAM" },
+        { "letter": "D", "text": "Ambos são idênticos em custo e flexibilidade" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "Fine-tuning treina novos pesos no modelo (estilo/formato persistente, custo de treino). RAG recupera contexto e injeta no prompt em runtime (atualizável, mais barato).",
+      "domain": "foundation-models-aplicacoes",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Para reduzir vieses em um modelo de classificação de crédito, qual ferramenta gerenciada é mais apropriada?",
+      "options": [
+        { "letter": "A", "text": "SageMaker Clarify" },
+        { "letter": "B", "text": "CloudTrail" },
+        { "letter": "C", "text": "Config" },
+        { "letter": "D", "text": "GuardDuty" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "SageMaker Clarify detecta bias pré e pós treino e gera relatórios de explicabilidade (SHAP). CloudTrail/Config/GuardDuty são serviços de auditoria e segurança, não de fairness.",
+      "domain": "ia-responsavel",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Qual abordagem reduz o risco de prompt injection em uma aplicação GenAI exposta a usuários externos?",
+      "options": [
+        { "letter": "A", "text": "Bedrock Guardrails + validação de input no app" },
+        { "letter": "B", "text": "Aumentar temperatura do modelo" },
+        { "letter": "C", "text": "Desabilitar CloudTrail" },
+        { "letter": "D", "text": "Permitir todos os tópicos no Guardrail" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "Defesa em camadas: Guardrails filtram conteúdo político/sensível/PII e a aplicação valida e sanitiza inputs. As outras opções pioram a postura de segurança.",
+      "domain": "seguranca-compliance-governanca",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Para gerar legendas automáticas em vídeos em português, qual serviço AWS é mais adequado?",
+      "options": [
+        { "letter": "A", "text": "Amazon Transcribe" },
+        { "letter": "B", "text": "Amazon Polly" },
+        { "letter": "C", "text": "Amazon Translate" },
+        { "letter": "D", "text": "Amazon Rekognition" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "Transcribe converte fala em texto (speech-to-text). Polly faz o contrário (TTS). Translate traduz texto. Rekognition é visão computacional.",
+      "domain": "foundation-models-aplicacoes",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Em RAG, qual componente é responsável por encontrar trechos relevantes nos documentos?",
+      "options": [
+        { "letter": "A", "text": "Vector store + busca por similaridade" },
+        { "letter": "B", "text": "O próprio LLM via fine-tuning" },
+        { "letter": "C", "text": "CloudWatch Logs Insights" },
+        { "letter": "D", "text": "Guardrails de tópicos" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "RAG usa embeddings dos documentos guardados em vector store (OpenSearch, Aurora pgvector, Pinecone). Busca por similaridade recupera top-K trechos relevantes para injetar no prompt.",
+      "domain": "generative-ai",
+      "difficulty": "medium"
+    },
+    {
+      "question": "Qual técnica de prompt engineering inclui exemplos de input/output no próprio prompt para guiar o modelo?",
+      "options": [
+        { "letter": "A", "text": "Few-shot prompting" },
+        { "letter": "B", "text": "Zero-shot prompting" },
+        { "letter": "C", "text": "Fine-tuning supervisionado" },
+        { "letter": "D", "text": "Embedding tuning" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "Few-shot inclui de 2 a 5 exemplos no prompt. Zero-shot não inclui exemplos. Fine-tuning altera pesos. Embedding tuning não é técnica padrão de prompting.",
+      "domain": "generative-ai",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Para auditoria de chamadas de API ao Bedrock (quem invocou, quando, com qual modelo), qual serviço usar?",
+      "options": [
+        { "letter": "A", "text": "AWS CloudTrail" },
+        { "letter": "B", "text": "AWS Config" },
+        { "letter": "C", "text": "Amazon Inspector" },
+        { "letter": "D", "text": "AWS Shield" }
+      ],
+      "correctLetters": ["A"],
+      "multipleAnswers": false,
+      "explanation": "CloudTrail registra chamadas de API (audit log). Config rastreia configurações de recursos. Inspector é vulnerability scanner. Shield é proteção DDoS.",
+      "domain": "seguranca-compliance-governanca",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+---
+slug: seguranca-compliance-governanca
+title: "Segurança, Compliance e Governança"
+domain: "Domain 5 - Security & Governance"
+order: 5
+estimatedMinutes: 45
+summary: "IAM para IA, KMS, VPC endpoints, isolamento de dados, AWS Config, CloudTrail e como aplicá-los em workloads de IA."
+videos:
+  - title: "Securing AI/ML workloads on AWS"
+    url: "https://www.youtube.com/watch?v=eAWtL1J85Cw"
+resources:
+  - title: "AWS Well-Architected: Machine Learning Lens"
+    url: "https://docs.aws.amazon.com/wellarchitected/latest/machine-learning-lens/machine-learning-lens.html"
+  - title: "Bedrock segurança e privacidade"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/security.html"
+  - title: "SageMaker security best practices"
+    url: "https://docs.aws.amazon.com/sagemaker/latest/dg/security.html"
+---
+
+## O que cai neste módulo
+
+Domínio com **~14%** da prova. Foco em **shared responsibility model** aplicado a IA.
+
+## Identidade e acesso
+
+- **IAM roles** para SageMaker, Bedrock, Lambda — sempre least-privilege.
+- **Service control policies (SCPs)** em Organizations para barrar regiões / serviços.
+- **IAM Identity Center** para SSO em consoles e CLI.
+
+## Proteção de dados
+
+- **Em trânsito:** TLS por padrão.
+- **Em repouso:** S3 com SSE-KMS, EBS encrypted, RDS encrypted.
+- **Chaves customer-managed** quando precisar de auditoria por chave.
+- **VPC endpoints (PrivateLink)** — Bedrock e SageMaker sem sair da VPC.
+
+## Isolamento de workloads
+
+- **SageMaker Studio em VPC privada** com NAT removido.
+- **Bedrock Provisioned Throughput** em VPC.
+- **Network Isolation** em training jobs (sem internet).
+
+## Auditoria e governança
+
+- **AWS CloudTrail** — quem chamou qual API, quando.
+- **AWS Config** — violações de políticas (ex.: bucket de dataset público).
+- **CloudWatch Logs / Metrics** — telemetria de endpoints.
+- **SageMaker Model Registry** — versões aprovadas / rejeitadas.
+
+## Compliance
+
+- Bedrock atende **HIPAA, SOC, ISO, GDPR** dependendo da região.
+- **Dados de prompt não são usados para re-treinar** modelos no Bedrock.
+
+## Modelos de responsabilidade compartilhada
+
+| AWS responsabiliza-se por | Cliente responsabiliza-se por |
+|---|---|
+| Infra do serviço gerenciado | Políticas IAM e KMS |
+| Patches de hardware | Dados sensíveis nos prompts |
+| Atualizações do FM hospedado | Avaliação de bias e fairness |
+
+## Checklist de estudo
+
+- [ ] Sei desenhar uma stack Bedrock + VPC endpoint + KMS.
+- [ ] Sei quando usar role vs. user, e o porquê de least-privilege.
+- [ ] Conheço CloudTrail, Config e seu papel em IA.
+- [ ] Sei explicar o que a AWS NUNCA faz com prompts do Bedrock.

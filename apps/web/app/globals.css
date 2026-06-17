@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	color-scheme: dark;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply bg-aws-night text-zinc-100 antialiased;
+	background-image: radial-gradient(circle at 20% 0%, rgba(255, 153, 0, 0.08), transparent 40%),
+		radial-gradient(circle at 90% 100%, rgba(35, 47, 62, 0.6), transparent 50%);
+	min-height: 100vh;
+}
+
+.prose-aws h2 {
+	@apply text-2xl font-semibold mt-10 mb-3 text-white;
+}
+.prose-aws h3 {
+	@apply text-xl font-semibold mt-8 mb-2 text-white;
+}
+.prose-aws p {
+	@apply text-zinc-300 leading-relaxed mb-4;
+}
+.prose-aws ul {
+	@apply list-disc list-inside text-zinc-300 mb-4 space-y-1;
+}
+.prose-aws ol {
+	@apply list-decimal list-inside text-zinc-300 mb-4 space-y-1;
+}
+.prose-aws code {
+	@apply bg-zinc-800 text-aws-orange px-1.5 py-0.5 rounded text-sm font-mono;
+}
+.prose-aws a {
+	@apply text-aws-orange underline underline-offset-2 hover:text-orange-300;
+}
+.prose-aws blockquote {
+	@apply border-l-4 border-aws-orange/60 pl-4 italic text-zinc-300 my-4;
+}
+
+/* Tabelas (GFM) */
+.prose-aws .table-wrap {
+	@apply my-6 overflow-x-auto rounded-xl border border-white/10 bg-white/[0.02];
+}
+.prose-aws table {
+	@apply w-full border-collapse text-sm;
+}
+.prose-aws thead {
+	@apply bg-white/[0.05];
+}
+.prose-aws th {
+	@apply px-3 py-2 text-left font-semibold text-white border-b border-white/10 align-top;
+}
+.prose-aws td {
+	@apply px-3 py-2 text-zinc-200 border-b border-white/5 align-top leading-relaxed;
+}
+.prose-aws tbody tr:last-child td {
+	@apply border-b-0;
+}
+.prose-aws tbody tr:hover {
+	@apply bg-white/[0.03];
+}
+
+/* Task lists (GFM) */
+.prose-aws input[type="checkbox"] {
+	@apply mr-2 accent-aws-orange;
+}
+
+/* Hr */
+.prose-aws hr {
+	@apply my-8 border-white/10;
+}
+
+/* Code blocks (fences) */
+.prose-aws pre {
+	@apply my-4 overflow-x-auto rounded-lg border border-white/10 bg-zinc-950/80 p-4 text-xs leading-relaxed;
+}
+.prose-aws pre code {
+	@apply bg-transparent text-zinc-100 p-0;
+}

@@ -1,0 +1,61 @@
+---
+slug: fundamentos-ia-ml
+title: "Fundamentos de IA e ML"
+domain: "Domain 1 - AI/ML Fundamentals"
+order: 1
+estimatedMinutes: 45
+summary: "O que é IA, ML e Deep Learning, principais tipos de aprendizado e onde cada serviço AWS se encaixa no pipeline de ML."
+videos:
+  - title: "AWS AI/ML Services em 10 minutos"
+    url: "https://www.youtube.com/watch?v=K8a_n5l5dlw"
+resources:
+  - title: "AWS AI Services (overview)"
+    url: "https://aws.amazon.com/ai/services/"
+  - title: "Amazon SageMaker — Documentação"
+    url: "https://docs.aws.amazon.com/sagemaker/"
+  - title: "AWS Machine Learning Blog"
+    url: "https://aws.amazon.com/blogs/machine-learning/"
+---
+
+## O que cai neste módulo
+
+Este domínio vale **~20%** da prova. O foco é garantir que você entenda o vocabulário de IA/ML e saiba ligar conceitos teóricos aos serviços AWS.
+
+## IA vs. ML vs. Deep Learning
+
+- **Inteligência Artificial (IA):** campo amplo, qualquer sistema que simula tarefas "inteligentes".
+- **Machine Learning (ML):** subconjunto de IA, onde o sistema aprende padrões a partir de dados.
+- **Deep Learning (DL):** subconjunto de ML usando redes neurais profundas, geralmente com grande volume de dados.
+
+## Tipos de aprendizado
+
+1. **Supervisionado** — dados rotulados (ex.: prever preço de casa).
+2. **Não-supervisionado** — sem rótulos (ex.: clustering de clientes).
+3. **Reforço** — agente aprende interagindo com um ambiente (ex.: robô jogando xadrez).
+4. **Self-supervised / Foundation Models** — base da onda GenAI atual.
+
+## Pipeline de ML na AWS
+
+| Etapa | Serviço AWS |
+|---|---|
+| Coleta / Storage | S3, Kinesis, DMS |
+| Preparação | AWS Glue, SageMaker Data Wrangler |
+| Treino | SageMaker Training |
+| Avaliação | SageMaker Experiments / Clarify |
+| Deploy | SageMaker Endpoints, Bedrock (para FMs) |
+| Monitoramento | SageMaker Model Monitor |
+
+## Serviços de IA gerenciados (high-level)
+
+- **Amazon Rekognition** — visão computacional.
+- **Amazon Comprehend** — NLP.
+- **Amazon Transcribe / Polly** — voz ↔ texto.
+- **Amazon Translate** — tradução.
+- **Amazon Personalize / Forecast** — recomendação e séries temporais.
+
+## Checklist de estudo
+
+- [ ] Sei explicar a diferença entre IA, ML e DL.
+- [ ] Consigo classificar problemas como supervisionado, não-supervisionado ou reforço.
+- [ ] Conheço os principais serviços AWS de cada etapa do pipeline.
+- [ ] Sei quando usar um serviço gerenciado (ex.: Rekognition) vs. treinar modelo próprio.

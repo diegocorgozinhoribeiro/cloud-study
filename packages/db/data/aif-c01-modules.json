@@ -1,0 +1,1009 @@
+{
+  "modules": [
+    {
+      "order": 1,
+      "slug": "introducao-ia-ml",
+      "title": "Introdução a IA e ML",
+      "domain": "Domain 1 - AI/ML Fundamentals",
+      "domainSlug": "fundamentos-ia-ml",
+      "estimatedMinutes": 45,
+      "mdxPath": "ai-practitioner/01-introducao-ia-ml.mdx",
+      "summary": "Este módulo estabelece o vocabulário base do exame. A meta é distinguir IA, machine learning, deep learning e IA generativa sem cair em definições soltas ou acadêmicas demais.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Qual diferenca entre IA, ML e deep learning?",
+          "back": "IA e o campo amplo; ML aprende com dados; deep learning usa redes neurais profundas."
+        },
+        {
+          "front": "O que e inferencia?",
+          "back": "Uso do modelo treinado para prever em novos dados com foco em latencia e custo."
+        },
+        {
+          "front": "Para que serve treinamento?",
+          "back": "Ajustar parametros para reduzir erro em uma metrica definida."
+        },
+        {
+          "front": "Quando um problema e classificacao?",
+          "back": "Quando a saida e uma classe discreta."
+        },
+        {
+          "front": "Quando usar regressao?",
+          "back": "Quando a saida e numerica continua."
+        },
+        {
+          "front": "Como detectar overfitting?",
+          "back": "Resultado bom em treino e ruim em validacao ou teste."
+        },
+        {
+          "front": "Como reduzir overfitting?",
+          "back": "Regularizacao, modelo mais simples e dados melhores."
+        },
+        {
+          "front": "Qual foco para prova neste modulo?",
+          "back": "Entender conceitos base para interpretar cenarios corretamente."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Classificacao ou regressao?",
+          "back": "Classificacao para classes, regressao para valor continuo."
+        },
+        {
+          "front": "Treino e inferencia sao iguais?",
+          "back": "Nao. Treino aprende, inferencia aplica."
+        },
+        {
+          "front": "Overfitting aparece como?",
+          "back": "Gap alto entre treino e validacao."
+        },
+        {
+          "front": "Metrica importa por que?",
+          "back": "Define o que o modelo otimiza."
+        },
+        {
+          "front": "Palavra-chave de revisao?",
+          "back": "Generalizacao."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "fundamentos-ia-generativa",
+      "title": "Fundamentos de IA Generativa",
+      "domain": "Domain 2 - Generative AI",
+      "domainSlug": "generative-ai",
+      "estimatedMinutes": 50,
+      "mdxPath": "ai-practitioner/02-fundamentos-ia-generativa.mdx",
+      "summary": "Aqui começa a base conceitual de IA generativa: prompt, token, contexto, temperatura, grounding e alucinação. Este é um dos pontos em que a prova exige clareza prática, não definições decoradas.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "O que define um bom prompt?",
+          "back": "Instrucao clara, contexto e formato de saida explicitados."
+        },
+        {
+          "front": "Para que servem embeddings?",
+          "back": "Representar semantica e viabilizar busca por similaridade."
+        },
+        {
+          "front": "Qual impacto dos tokens?",
+          "back": "Mais tokens aumentam custo e latencia."
+        },
+        {
+          "front": "Quando preferir RAG a fine-tuning?",
+          "back": "Quando o conhecimento muda com frequencia."
+        },
+        {
+          "front": "O que e hallucination?",
+          "back": "Resposta plausivel sem base confiavel."
+        },
+        {
+          "front": "O que sao foundation models?",
+          "back": "Modelos gerais pre-treinados para varias tarefas."
+        },
+        {
+          "front": "Como reduzir erro factual?",
+          "back": "Limitar resposta ao contexto recuperado."
+        },
+        {
+          "front": "Trade-off central de GenAI?",
+          "back": "Qualidade versus custo versus latencia."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "RAG ajuda quando?",
+          "back": "Quando a base de conhecimento muda sempre."
+        },
+        {
+          "front": "Token importa por que?",
+          "back": "Custo e desempenho."
+        },
+        {
+          "front": "Embedding faz o que?",
+          "back": "Busca semantica."
+        },
+        {
+          "front": "Risco de prompt vago?",
+          "back": "Resposta inconsistente."
+        },
+        {
+          "front": "Termo chave?",
+          "back": "Grounding."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "fundamentos-ml",
+      "title": "Fundamentos de Machine Learning",
+      "domain": "Domain 1 - AI/ML Fundamentals",
+      "domainSlug": "fundamentos-ia-ml",
+      "estimatedMinutes": 60,
+      "mdxPath": "ai-practitioner/03-fundamentos-ml.mdx",
+      "summary": "O AIF-C01 não exige matemática pesada, mas exige que você entenda como ML aprende com dados e por que qualidade de dados, rótulos e avaliação importam.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Supervisionado vs nao supervisionado?",
+          "back": "Supervisionado usa rotulos; nao supervisionado encontra padroes sem rotulo."
+        },
+        {
+          "front": "Por que separar treino, validacao e teste?",
+          "back": "Para ajustar e medir generalizacao sem vies."
+        },
+        {
+          "front": "O que e feature engineering?",
+          "back": "Criar e transformar atributos que aumentam sinal util."
+        },
+        {
+          "front": "Quando usar matriz de confusao?",
+          "back": "Para enxergar erros por classe."
+        },
+        {
+          "front": "Para que normalizar?",
+          "back": "Evitar distorcao por escalas muito diferentes."
+        },
+        {
+          "front": "O que e drift de dados?",
+          "back": "Mudanca de distribuicao ao longo do tempo."
+        },
+        {
+          "front": "Como evitar data leakage?",
+          "back": "Nao usar informacao futura no treino."
+        },
+        {
+          "front": "Qual validacao final robusta?",
+          "back": "Teste em cenarios proximos ao uso real."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Quando usar matriz de confusao?",
+          "back": "Quando precisa ver tipo de erro por classe."
+        },
+        {
+          "front": "Data leakage e?",
+          "back": "Vazamento de informacao indevida no treino."
+        },
+        {
+          "front": "Drift e?",
+          "back": "Mudanca no dado de producao."
+        },
+        {
+          "front": "Passo inicial de melhoria?",
+          "back": "Qualidade de dados."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Generalizacao."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "modelos-fundacionais-llms",
+      "title": "Modelos Fundacionais e LLMs",
+      "domain": "Domain 3 - Foundation Models",
+      "domainSlug": "foundation-models-aplicacoes",
+      "estimatedMinutes": 55,
+      "mdxPath": "ai-practitioner/04-modelos-fundacionais-llms.mdx",
+      "summary": "Este módulo conecta teoria e arquitetura: o que são foundation models, como LLMs se encaixam nesse universo e por que embeddings, vetores e RAG aparecem juntos em tantas soluções na AWS.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "O que define um LLM?",
+          "back": "Modelo de linguagem em grande escala para gerar texto por tokens."
+        },
+        {
+          "front": "Quando considerar fine-tuning?",
+          "back": "Quando prompt nao entrega comportamento estavel."
+        },
+        {
+          "front": "Qual papel do contexto?",
+          "back": "Delimitar informacao usada na resposta."
+        },
+        {
+          "front": "Temperatura alta faz o que?",
+          "back": "Aumenta variacao e criatividade."
+        },
+        {
+          "front": "Janela de contexto significa?",
+          "back": "Limite de tokens por requisicao."
+        },
+        {
+          "front": "Como avaliar resposta?",
+          "back": "Com criterios objetivos de qualidade."
+        },
+        {
+          "front": "Sinal de contexto mal montado?",
+          "back": "Perda de instrucoes importantes."
+        },
+        {
+          "front": "Como equilibrar custo e qualidade?",
+          "back": "Modelo proporcional e prompt enxuto."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Temperatura baixa gera?",
+          "back": "Mais consistencia."
+        },
+        {
+          "front": "Janela de contexto e?",
+          "back": "Limite total de tokens."
+        },
+        {
+          "front": "Fine-tuning quando?",
+          "back": "Especializacao persistente."
+        },
+        {
+          "front": "Avaliacao precisa de?",
+          "back": "Metricas claras."
+        },
+        {
+          "front": "Termo-chave?",
+          "back": "Contexto."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "amazon-bedrock",
+      "title": "Amazon Bedrock",
+      "domain": "Domain 3 - Foundation Models",
+      "domainSlug": "foundation-models-aplicacoes",
+      "estimatedMinutes": 60,
+      "mdxPath": "ai-practitioner/05-amazon-bedrock.mdx",
+      "summary": "Amazon Bedrock é o eixo mais importante da certificação para IA generativa na AWS. O exame cobra o que ele resolve, quando usá-lo e como integrá-lo com segurança e governança.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Valor central do Bedrock?",
+          "back": "Acesso a modelos gerenciados sem operar infraestrutura de ML."
+        },
+        {
+          "front": "Modelos gerenciados sao?",
+          "back": "Foundation models expostos por API."
+        },
+        {
+          "front": "Quando usar Agents for Bedrock?",
+          "back": "Fluxos com multiplas etapas e ferramentas."
+        },
+        {
+          "front": "Knowledge Bases serve para?",
+          "back": "Grounding com recuperacao de contexto empresarial."
+        },
+        {
+          "front": "Guardrails fazem o que?",
+          "back": "Aplicam politicas de conteudo e seguranca."
+        },
+        {
+          "front": "Como Bedrock ajuda compliance?",
+          "back": "Integracao com IAM, auditoria e criptografia."
+        },
+        {
+          "front": "Integracao tipica de app?",
+          "back": "Backend chama Bedrock e aplica regras de negocio."
+        },
+        {
+          "front": "Erro comum no exame?",
+          "back": "Escolher retreinamento quando faltava RAG e guardrails."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Quando Agents?",
+          "back": "Quando precisa orquestracao."
+        },
+        {
+          "front": "Knowledge Base resolve?",
+          "back": "Contexto atualizado."
+        },
+        {
+          "front": "Guardrails sao para?",
+          "back": "Controle de risco de conteudo."
+        },
+        {
+          "front": "Bedrock substitui IAM?",
+          "back": "Nao, complementa."
+        },
+        {
+          "front": "Termo-chave?",
+          "back": "Modelos gerenciados."
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "amazon-sagemaker",
+      "title": "Amazon SageMaker",
+      "domain": "Domain 3 - Foundation Models",
+      "domainSlug": "foundation-models-aplicacoes",
+      "estimatedMinutes": 55,
+      "mdxPath": "ai-practitioner/06-amazon-sagemaker.mdx",
+      "summary": "SageMaker AI aparece quando o problema deixa de ser apenas usar um modelo pronto e passa a exigir preparo de dados, treinamento, avaliação, implantação e operação de ML em escala.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Quando SageMaker e mais indicado?",
+          "back": "Quando precisa ciclo completo de ML com maior controle tecnico."
+        },
+        {
+          "front": "Notebooks sao usados para?",
+          "back": "Explorar dados e testar modelos."
+        },
+        {
+          "front": "Endpoint no SageMaker e?",
+          "back": "Servico de inferencia online escalavel."
+        },
+        {
+          "front": "Pipeline no SageMaker faz o que?",
+          "back": "Automatiza treino, validacao e deploy."
+        },
+        {
+          "front": "Feature Store ajuda em que?",
+          "back": "Consistencia entre treino e producao."
+        },
+        {
+          "front": "Ciclo de ML coberto como?",
+          "back": "Da preparacao de dados ao monitoramento."
+        },
+        {
+          "front": "Como reduzir custo de inferencia?",
+          "back": "Dimensionar endpoint conforme carga real."
+        },
+        {
+          "front": "Confusao comum na prova?",
+          "back": "Achar que SageMaker e so notebook."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Endpoint serve para?",
+          "back": "Inferencia de baixa latencia."
+        },
+        {
+          "front": "Pipeline resolve?",
+          "back": "Repetibilidade operacional."
+        },
+        {
+          "front": "Feature Store evita?",
+          "back": "Desalinhamento treino-producao."
+        },
+        {
+          "front": "SageMaker x servico pronto?",
+          "back": "Mais controle e customizacao."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "MLOps."
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "ia-responsavel-governanca",
+      "title": "IA Responsável e Governança",
+      "domain": "Domain 4 - Responsible AI",
+      "domainSlug": "ia-responsavel",
+      "estimatedMinutes": 45,
+      "mdxPath": "ai-practitioner/07-ia-responsavel-governanca.mdx",
+      "summary": "O exame não trata responsible AI como tema abstrato. Ele conecta risco, revisão humana, explicabilidade, guardrails, auditoria e políticas de uso a cenários bem concretos.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "O que e bias?",
+          "back": "Desvio sistematico de resultado entre grupos."
+        },
+        {
+          "front": "Fairness difere de acuracia como?",
+          "back": "Fairness mede equidade, acuracia mede acerto medio."
+        },
+        {
+          "front": "Explainability importa por que?",
+          "back": "Permite auditoria e justificativa de decisoes."
+        },
+        {
+          "front": "Privacy em IA exige o que?",
+          "back": "Minimizacao e controle de dados sensiveis."
+        },
+        {
+          "front": "Safety cobre quais riscos?",
+          "back": "Saidas nocivas e uso indevido."
+        },
+        {
+          "front": "Governanca define o que?",
+          "back": "Papeis, controles e responsabilidade."
+        },
+        {
+          "front": "Quando reavaliar risco etico?",
+          "back": "Ao mudar dados, publico ou finalidade."
+        },
+        {
+          "front": "Erro comum de prova?",
+          "back": "Confundir seguranca tecnica com governanca."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Bias e fairness sao iguais?",
+          "back": "Nao."
+        },
+        {
+          "front": "Explainability para que?",
+          "back": "Auditoria e confianca."
+        },
+        {
+          "front": "Privacy exige?",
+          "back": "Protecao de dados."
+        },
+        {
+          "front": "Safety foca?",
+          "back": "Prevenir dano."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Governanca."
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "dados-para-ia",
+      "title": "Dados para IA",
+      "domain": "Domain 1 - AI/ML Fundamentals",
+      "domainSlug": "fundamentos-ia-ml",
+      "estimatedMinutes": 45,
+      "mdxPath": "ai-practitioner/08-dados-para-ia.mdx",
+      "summary": "Modelos só respondem bem quando recebem dados corretos, acessíveis e governados. O exame cobra exatamente esse raciocínio: dado limpo, atualizado e protegido é parte da arquitetura de IA, não detalhe secundário.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Por que qualidade de dados e critica?",
+          "back": "Modelo aprende exatamente o padrao presente nos dados."
+        },
+        {
+          "front": "Rotulagem inconsistente causa?",
+          "back": "Ruido e baixa generalizacao."
+        },
+        {
+          "front": "Como escolher dataset?",
+          "back": "Representatividade e cobertura de cenarios reais."
+        },
+        {
+          "front": "Preparacao de dados inclui?",
+          "back": "Limpeza, transformacao e padronizacao."
+        },
+        {
+          "front": "Embeddings ajudam em que?",
+          "back": "Busca semantica e recuperacao contextual."
+        },
+        {
+          "front": "Dados sensiveis devem ser tratados como?",
+          "back": "Classificados, protegidos e auditados."
+        },
+        {
+          "front": "Sinal de dataset fraco?",
+          "back": "Vai bem offline e falha em producao."
+        },
+        {
+          "front": "Decisao robusta para prova?",
+          "back": "Corrigir dado antes de aumentar complexidade do modelo."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Qualidade de dado impacta?",
+          "back": "Precisao e confianca."
+        },
+        {
+          "front": "Rotulo ruim gera?",
+          "back": "Modelo confuso."
+        },
+        {
+          "front": "Embeddings usados onde?",
+          "back": "RAG e busca."
+        },
+        {
+          "front": "Dado sensivel pede?",
+          "back": "Controle de acesso."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Representatividade."
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "engenharia-de-prompts",
+      "title": "Engenharia de Prompts",
+      "domain": "Domain 2 - Generative AI",
+      "domainSlug": "generative-ai",
+      "estimatedMinutes": 45,
+      "mdxPath": "ai-practitioner/09-engenharia-de-prompts.mdx",
+      "summary": "Engenharia de prompts é um dos temas mais práticos do exame. A prova quer que você entenda como instrução, contexto, formato e limites mudam o comportamento da aplicação generativa.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Instrucao clara contem o que?",
+          "back": "Objetivo, contexto e formato esperado."
+        },
+        {
+          "front": "Quando zero-shot funciona bem?",
+          "back": "Tarefa simples e conhecida pelo modelo."
+        },
+        {
+          "front": "Few-shot agrega quando?",
+          "back": "Quando exemplos definem o padrao de saida."
+        },
+        {
+          "front": "Chain-of-thought deve ser tratado como?",
+          "back": "Conceito de decomposicao sem expor raciocinio privado."
+        },
+        {
+          "front": "Delimitar contexto reduz o que?",
+          "back": "Ambiguidade e resposta fora de escopo."
+        },
+        {
+          "front": "Como avaliar saida de prompt?",
+          "back": "Por precisao, formato, seguranca e completude."
+        },
+        {
+          "front": "Erro comum em prompts?",
+          "back": "Aumentar tamanho sem resolver falta de clareza."
+        },
+        {
+          "front": "Como otimizar com previsibilidade?",
+          "back": "Versionar prompts e testar por cenarios."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Zero-shot quando?",
+          "back": "Tarefa direta."
+        },
+        {
+          "front": "Few-shot para que?",
+          "back": "Fixar formato."
+        },
+        {
+          "front": "Contexto deve ser?",
+          "back": "Delimitado."
+        },
+        {
+          "front": "Avaliacao exige?",
+          "back": "Criterio objetivo."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Clareza."
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "ia-generativa-na-aws",
+      "title": "IA Generativa na AWS",
+      "domain": "Domain 2 - Generative AI",
+      "domainSlug": "generative-ai",
+      "estimatedMinutes": 50,
+      "mdxPath": "ai-practitioner/10-ia-generativa-na-aws.mdx",
+      "summary": "Neste módulo você liga os conceitos de GenAI à arquitetura de aplicação: front-end, autenticação, backend, observabilidade, bases documentais e serviços de integração na AWS.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Arquitetura base de app GenAI na AWS?",
+          "back": "Aplicacao, modelo, contexto de dados e controles de seguranca."
+        },
+        {
+          "front": "Quando escolher Bedrock?",
+          "back": "Quando precisa velocidade com menor operacao de infraestrutura."
+        },
+        {
+          "front": "Lambda ajuda como?",
+          "back": "Orquestrando chamadas sob demanda."
+        },
+        {
+          "front": "S3 e usado para que?",
+          "back": "Guardar documentos e artefatos de contexto."
+        },
+        {
+          "front": "IAM entra em qual ponto?",
+          "back": "No controle de acesso entre app, dados e modelo."
+        },
+        {
+          "front": "Como reduzir latencia percebida?",
+          "back": "Streaming e prompt mais objetivo."
+        },
+        {
+          "front": "Governanca operacional inclui?",
+          "back": "Auditoria de prompts, respostas e acessos."
+        },
+        {
+          "front": "Sinal de arquitetura madura?",
+          "back": "Valor de negocio com custo e risco controlados."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Bedrock acelera o que?",
+          "back": "Time-to-market de GenAI."
+        },
+        {
+          "front": "IAM para que?",
+          "back": "Acesso minimo necessario."
+        },
+        {
+          "front": "S3 guarda?",
+          "back": "Base de conhecimento."
+        },
+        {
+          "front": "Latencia reduz com?",
+          "back": "Streaming."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Arquitetura."
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "seguranca-conformidade-ia",
+      "title": "Segurança e Conformidade em IA",
+      "domain": "Domain 5 - Security & Governance",
+      "domainSlug": "seguranca-compliance-governanca",
+      "estimatedMinutes": 45,
+      "mdxPath": "ai-practitioner/11-seguranca-conformidade-ia.mdx",
+      "summary": "Segurança em IA não é um módulo isolado: ela atravessa dado, modelo, prompt, identidade, logs e integração. O exame gosta justamente dessa visão sistêmica.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "O que e prompt injection?",
+          "back": "Ataque que tenta sobrescrever instrucoes de seguranca."
+        },
+        {
+          "front": "Como ocorre data leakage?",
+          "back": "Exposicao indevida de informacao sensivel."
+        },
+        {
+          "front": "Guardrails mitigam o que?",
+          "back": "Saidas e entradas fora de politica."
+        },
+        {
+          "front": "Controle de acesso importa por que?",
+          "back": "Restringe invocacao e consulta a dados criticos."
+        },
+        {
+          "front": "Compliance exige quais evidencias?",
+          "back": "Auditoria, retencao e rastreabilidade de uso."
+        },
+        {
+          "front": "Monitoramento continuo observa o que?",
+          "back": "Abuso, bypass e risco de vazamento."
+        },
+        {
+          "front": "Mitigacao inicial para injection?",
+          "back": "Separar instrucoes de sistema e validar entrada."
+        },
+        {
+          "front": "Erro comum em seguranca de IA?",
+          "back": "Confiar em uma unica camada de protecao."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Injection e?",
+          "back": "Tentativa de burlar politica."
+        },
+        {
+          "front": "Leakage e?",
+          "back": "Vazamento de dado."
+        },
+        {
+          "front": "Guardrails ajudam?",
+          "back": "Filtrar risco."
+        },
+        {
+          "front": "Compliance pede?",
+          "back": "Evidencia auditavel."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Defesa em camadas."
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "casos-de-uso-arquiteturas",
+      "title": "Casos de Uso e Arquiteturas",
+      "domain": "Domain 3 - Foundation Models",
+      "domainSlug": "foundation-models-aplicacoes",
+      "estimatedMinutes": 50,
+      "mdxPath": "ai-practitioner/12-casos-de-uso-arquiteturas.mdx",
+      "summary": "A certificação cobra menos fórmulas e mais julgamento: qual serviço atende melhor determinado problema? Este módulo organiza esse raciocínio em cenários reais e comparações úteis.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Como priorizar caso de uso?",
+          "back": "Dor clara, dados disponiveis e metrica de impacto."
+        },
+        {
+          "front": "Quando eventos ajudam?",
+          "back": "Fluxos assincronos com picos variaveis."
+        },
+        {
+          "front": "FAQ bot vs copiloto?",
+          "back": "FAQ responde fixo; copiloto usa contexto operacional."
+        },
+        {
+          "front": "Batch ou real-time?",
+          "back": "Definido pelo SLA do processo."
+        },
+        {
+          "front": "Por que desacoplar camadas?",
+          "back": "Evolucao com menos risco e lock-in menor."
+        },
+        {
+          "front": "Como reduzir lock-in?",
+          "back": "Interfaces padronizadas e contratos claros."
+        },
+        {
+          "front": "Anti-pattern comum?",
+          "back": "Usar LLM onde regra simples basta."
+        },
+        {
+          "front": "Sinal de boa arquitetura?",
+          "back": "Equilibrio entre complexidade, seguranca e valor."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Caso de uso bom tem?",
+          "back": "ROI claro."
+        },
+        {
+          "front": "Batch x real-time?",
+          "back": "Depende do SLA."
+        },
+        {
+          "front": "Desacoplamento para que?",
+          "back": "Evoluir sem quebrar tudo."
+        },
+        {
+          "front": "Anti-pattern?",
+          "back": "LLM para tudo."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Aderencia ao cenario."
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "slug": "servicos-ia-aws",
+      "title": "Serviços de IA da AWS",
+      "domain": "Domain 3 - Foundation Models",
+      "domainSlug": "foundation-models-aplicacoes",
+      "estimatedMinutes": 50,
+      "mdxPath": "ai-practitioner/13-servicos-ia-aws.mdx",
+      "summary": "Este módulo faz a revisão orientada por serviço. Em vez de decorar listas, o foco é entender qual problema cada serviço resolve e como ele costuma aparecer em alternativa de prova.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Rekognition e indicado para?",
+          "back": "Visao computacional em imagem e video."
+        },
+        {
+          "front": "Comprehend resolve que tipo de tarefa?",
+          "back": "NLP classico como sentimento e entidades."
+        },
+        {
+          "front": "Textract e usado para?",
+          "back": "Extracao estruturada de documentos."
+        },
+        {
+          "front": "Transcribe e ideal quando?",
+          "back": "Conversao de audio para texto."
+        },
+        {
+          "front": "Translate agrega em qual cenario?",
+          "back": "Fluxos multilanguage."
+        },
+        {
+          "front": "Polly oferece o que?",
+          "back": "Texto para fala natural."
+        },
+        {
+          "front": "Diferenca para Bedrock?",
+          "back": "Servicos especializados versus plataforma de FM."
+        },
+        {
+          "front": "Como evitar erro de escolha na prova?",
+          "back": "Partir do tipo de entrada e saida desejada."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Rekognition x Textract?",
+          "back": "Visao geral x documento."
+        },
+        {
+          "front": "Comprehend para?",
+          "back": "NLP classico."
+        },
+        {
+          "front": "Transcribe para?",
+          "back": "Audio-texto."
+        },
+        {
+          "front": "Polly para?",
+          "back": "Texto-fala."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Servico certo para tarefa certa."
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "slug": "integracao-com-aplicacoes",
+      "title": "Integração com Aplicações",
+      "domain": "Domain 3 - Foundation Models",
+      "domainSlug": "foundation-models-aplicacoes",
+      "estimatedMinutes": 45,
+      "mdxPath": "ai-practitioner/14-integracao-com-aplicacoes.mdx",
+      "summary": "IA útil é IA integrada. Este módulo trata de como conectar serviços de IA a aplicações, APIs, eventos, filas e componentes corporativos sem perder controle da arquitetura.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Padrao de integracao recomendado para legado?",
+          "back": "Camada de API intermediaria."
+        },
+        {
+          "front": "Por que usar filas?",
+          "back": "Absorver picos e desacoplar processamento."
+        },
+        {
+          "front": "Como tratar timeout de inferencia?",
+          "back": "Retry com backoff e fallback controlado."
+        },
+        {
+          "front": "Risco de chamada direta no front-end?",
+          "back": "Exposicao de credenciais e perda de controle."
+        },
+        {
+          "front": "Como versionar prompt e saida?",
+          "back": "Controle por repositorio e testes de regressao."
+        },
+        {
+          "front": "Metrica operacional principal?",
+          "back": "Latencia p95 combinada com taxa de erro e custo."
+        },
+        {
+          "front": "Quando cache ajuda?",
+          "back": "Perguntas recorrentes com baixa variacao de resposta."
+        },
+        {
+          "front": "Sinal de integracao madura?",
+          "back": "Seguranca ponta a ponta e observabilidade."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Fila serve para?",
+          "back": "Resiliencia e escala."
+        },
+        {
+          "front": "Timeout trata como?",
+          "back": "Retry/backoff."
+        },
+        {
+          "front": "Front-end direto e risco por?",
+          "back": "Segredo exposto."
+        },
+        {
+          "front": "Versionamento de prompt?",
+          "back": "Evita regressao."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Desacoplamento."
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "slug": "boas-praticas-otimizacao",
+      "title": "Boas Práticas e Otimização",
+      "domain": "Domain 5 - Security & Governance",
+      "domainSlug": "seguranca-compliance-governanca",
+      "estimatedMinutes": 40,
+      "mdxPath": "ai-practitioner/15-boas-praticas-otimizacao.mdx",
+      "summary": "Depois de entender serviços e arquiteturas, falta aprender a operá-los bem. O exame cobra muito a ideia de eficiência: atingir objetivo com menor custo, menor risco e menor complexidade desnecessária.",
+      "resources": [],
+      "flashcards": [
+        {
+          "front": "Principio de otimizacao em IA aplicada?",
+          "back": "Entregar valor maximo com custo e risco controlados."
+        },
+        {
+          "front": "Como reduzir custo de inferencia?",
+          "back": "Prompt enxuto e modelo proporcional a tarefa."
+        },
+        {
+          "front": "Por que observabilidade e obrigatoria?",
+          "back": "Sem telemetria nao ha melhoria sustentavel."
+        },
+        {
+          "front": "Avaliacao continua evita o que?",
+          "back": "Regressoes silenciosas de qualidade."
+        },
+        {
+          "front": "Otimizacao de RAG foca em?",
+          "back": "Recuperar poucos trechos altamente relevantes."
+        },
+        {
+          "front": "Fallback entre modelos quando usar?",
+          "back": "Quando criticidade e custo variam por chamada."
+        },
+        {
+          "front": "Como evitar over-engineering?",
+          "back": "Evoluir apenas apos medir gargalos reais."
+        },
+        {
+          "front": "Decisao melhor avaliada em prova?",
+          "back": "A que equilibra eficiencia, seguranca e aderencia ao cenario."
+        }
+      ],
+      "quickQuestions": [
+        {
+          "front": "Custo cai com?",
+          "back": "Menos tokens desnecessarios."
+        },
+        {
+          "front": "Observabilidade para?",
+          "back": "Diagnosticar e otimizar."
+        },
+        {
+          "front": "Fallback para?",
+          "back": "Balancear custo e qualidade."
+        },
+        {
+          "front": "Over-engineering evita como?",
+          "back": "Medindo antes."
+        },
+        {
+          "front": "Palavra-chave?",
+          "back": "Eficiencia."
+        }
+      ]
+    }
+  ]
+}

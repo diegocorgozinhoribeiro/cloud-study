@@ -1,0 +1,70 @@
+---
+slug: ia-responsavel
+title: "IA Responsável"
+domain: "Domain 4 - Responsible AI"
+order: 4
+estimatedMinutes: 40
+summary: "Bias, fairness, explicabilidade, transparência e como SageMaker Clarify + Bedrock Guardrails endereçam IA responsável na AWS."
+videos:
+  - title: "Responsible AI on AWS"
+    url: "https://www.youtube.com/watch?v=qpAvAaIYzZk"
+resources:
+  - title: "AWS Responsible AI"
+    url: "https://aws.amazon.com/machine-learning/responsible-ai/"
+  - title: "SageMaker Clarify"
+    url: "https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html"
+  - title: "Bedrock Guardrails"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html"
+---
+
+## O que cai neste módulo
+
+Domínio com **~14%** da prova. Conceitos + serviços AWS para mitigar riscos de IA.
+
+## Pilares de IA responsável
+
+- **Fairness** — evitar discriminação por gênero, raça, idade etc.
+- **Explicability** — entender *por que* o modelo previu X.
+- **Robustness** — resistência a inputs adversariais.
+- **Privacy** — proteção de dados sensíveis.
+- **Transparency** — documentar dados, limitações, casos de uso.
+- **Governance** — quem decide, quem aprova, quem audita.
+
+## Tipos de bias
+
+- **Bias nos dados** (sub-representação)
+- **Bias no modelo** (atalho estatístico)
+- **Bias na operação** (feedback loops)
+
+## Serviços AWS
+
+### SageMaker Clarify
+
+- Detecta bias **pré-treino** (datasets) e **pós-treino** (predições).
+- Calcula métricas de fairness (DPL, KL, etc.).
+- Gera explicações com **SHAP values**.
+
+### Bedrock Guardrails
+
+- Filtra conteúdo nocivo (ódio, violência, sexual).
+- Bloqueia PII (mascara automaticamente).
+- Tópicos negados (configurável).
+- Funciona em **input e output** do modelo.
+
+### Amazon Comprehend PII
+
+- Detecta e redaciona PII em texto.
+
+## Boas práticas
+
+- Manter **model cards** (documentação estruturada).
+- Avaliar nos grupos demográficos relevantes.
+- Ter humano no loop em decisões de alto impacto.
+- Monitorar drift em produção.
+
+## Checklist de estudo
+
+- [ ] Conheço os 6 pilares de IA responsável.
+- [ ] Sei o que Clarify faz pré e pós-treino.
+- [ ] Sei configurar Bedrock Guardrails para PII + tópicos.
+- [ ] Entendo o que é model card e por que importa.

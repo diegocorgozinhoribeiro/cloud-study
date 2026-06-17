@@ -1,0 +1,24 @@
+{
+  "name": "@aws-study/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "scripts": {
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:seed": "tsx seed.ts",
+    "db:make-admin": "tsx make-admin.ts"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.9.4",
+    "drizzle-orm": "^0.33.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "drizzle-kit": "^0.24.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.4.0"
+  }
+}

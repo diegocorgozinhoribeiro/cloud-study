@@ -1,0 +1,175 @@
+---
+slug: amazon-sagemaker
+title: "Amazon SageMaker"
+domain: "Domain 3 - Foundation Models"
+order: 6
+estimatedMinutes: 55
+summary: "SageMaker AI aparece quando o problema deixa de ser apenas usar um modelo pronto e passa a exigir preparo de dados, treinamento, avaliação, implantação e operação de ML em escala."
+---
+
+SageMaker AI aparece quando o problema deixa de ser apenas usar um modelo pronto e passa a exigir preparo de dados, treinamento, avaliação, implantação e operação de ML em escala.
+
+## Objetivo
+
+Compreender o papel do SageMaker AI no ecossistema da AWS, incluindo Studio, Canvas, JumpStart, treinamento, tipos de inferência e diferença prática para Bedrock.
+
+## Onde este tema aparece no AIF-C01
+
+- Identificar quando o enunciado pede ML customizado ou ciclo de vida de modelos.
+- Distinguir treinamento, deploy e monitoramento no SageMaker AI.
+- Comparar no-code/no-code assistido com abordagens mais técnicas.
+
+
+## Serviços AWS principais
+
+| Serviço AWS | Papel no módulo | Como aparece na prova |
+| --- | --- | --- |
+| Amazon SageMaker AI | Plataforma de ponta a ponta para ML. | Cai quando há necessidade de construir e operar modelos customizados. |
+| SageMaker Studio | Ambiente integrado para experimentação e desenvolvimento. | Pode aparecer como interface de trabalho de cientistas de dados. |
+| SageMaker Canvas | Experiência de ML para analistas sem foco em código. | Aparece em cenários de democratização do ML. |
+| SageMaker JumpStart | Modelos e soluções pré-configurados. | Ajuda a acelerar adoção sem começar do zero. |
+
+## Conceitos essenciais
+
+### Ciclo de vida de ML no SageMaker AI
+
+SageMaker AI cobre preparação de dados, experimentação, treinamento, ajustes, deploy, monitoramento e governança. Isso o diferencia de serviços pontuais: a proposta é servir como plataforma operacional para workloads de ML.
+
+### Opções de inferência
+
+A inferência pode ser em tempo real, serverless, assíncrona ou em lote. O AIF-C01 não entra em detalhes profundos de tuning, mas espera que você entenda quando uma carga intermitente pede serverless e quando um processamento grande e tolerante a tempo pede batch.
+
+### SageMaker AI vs Bedrock
+
+Se o problema é usar FMs gerenciados, Bedrock é o nome mais forte. Se o problema é construir, treinar e operar modelos customizados, SageMaker AI assume o protagonismo. Em várias questões, o segredo é ler se a empresa quer consumir IA pronta ou desenvolver seu próprio pipeline de ML.
+
+## Exemplo prático
+
+### Previsão de demanda com dados históricos próprios
+
+Uma empresa possui histórico detalhado de vendas e quer treinar um modelo específico para seu contexto. Nesse caso, a necessidade deixa de ser apenas consumir um FM e passa a envolver preparo de dados, experimento, ajuste e implantação. Esse é o território clássico do SageMaker AI.
+
+## Raciocínio arquitetural
+
+### Canvas para democratizar, Studio para aprofundar
+
+Canvas faz sentido quando usuários de negócio precisam criar previsões ou classificações sem programar intensamente. Studio faz sentido para times técnicos que precisam notebooks, pipelines, tuning e integração mais profunda.
+
+### Escolha o modo de inferência pelo comportamento da carga
+
+Se a carga é esporádica e sensível a custo ocioso, serverless faz sentido. Se exige resposta contínua e estável, endpoint de tempo real pode ser mais adequado. Se a tarefa processa grandes lotes off-line, batch costuma ser a resposta natural.
+
+## Boas práticas
+
+- Defina claramente se o problema exige modelo customizado ou serviço gerenciado pronto.
+- Use S3 como base organizada para datasets e artefatos.
+- Escolha o modo de inferência conforme latência, custo e padrão de tráfego.
+- Mantenha rastreabilidade dos experimentos e versões do modelo.
+- Evite operar capacidade permanente quando a carga for intermitente.
+
+## Dicas de prova
+
+- Canvas aparece quando a empresa quer ML sem código pesado.
+- JumpStart acelera prototipagem com modelos e soluções pré-montadas.
+- Batch inference é diferente de endpoint em tempo real.
+- Se a pergunta é sobre treinar e operar ML próprio, pense em SageMaker AI.
+
+## Armadilhas comuns
+
+- Confundir uso de FM por API com ciclo completo de ML customizado.
+- Escolher endpoint real-time para carga totalmente batch.
+- Ignorar custos de manter capacidade sempre ligada.
+- Achar que Canvas elimina necessidade de dados bem preparados.
+
+## Resumo para revisão
+
+- SageMaker AI é plataforma de ML de ponta a ponta.
+- Canvas, Studio e JumpStart atendem perfis e necessidades diferentes.
+- Treinamento e inferência são fases distintas dentro da plataforma.
+- A escolha do modo de inferência afeta custo e latência.
+- Bedrock e SageMaker AI não competem em tudo; muitas vezes se complementam.
+
+## Próximos passos
+
+- Resolva as questões do módulo antes de seguir.
+- Revise os flashcards como revisão espaçada.
+- Consulte o lab para consolidar a parte prática.
+- Revisão complementar: [Módulo 05 — Amazon Bedrock](../05-Amazon-Bedrock/README.md).
+- Continue para [Módulo 07 — IA Responsável e Governança](../07-IA-Responsavel-e-Governanca/README.md).
+
+## Cheatsheet
+
+> Revisão rápida pensada para a reta final do exame AWS Certified AI Practitioner.
+
+## Visão rápida
+
+| Tópico | O que lembrar | Armadilha de prova |
+| --- | --- | --- |
+| Studio | Ambiente técnico para desenvolvimento e experimentação. | Não confundir com Canvas. |
+| Canvas | ML low-code/no-code para analistas. | Ainda depende de dados adequados. |
+| JumpStart | Acelera início com modelos e templates. | Não substitui avaliação do caso de uso. |
+| Batch inference | Processamento em lote, fora do caminho crítico do usuário. | Não usar quando a pergunta pede resposta imediata. |
+
+## Regras práticas
+
+- Defina claramente se o problema exige modelo customizado ou serviço gerenciado pronto.
+- Use S3 como base organizada para datasets e artefatos.
+- Escolha o modo de inferência conforme latência, custo e padrão de tráfego.
+- Mantenha rastreabilidade dos experimentos e versões do modelo.
+
+## Gatilhos de memorização
+
+- Bedrock consome FMs; SageMaker AI constrói e opera ML.
+- Canvas democratiza; Studio aprofunda.
+- Carga define o tipo de inferência.
+
+## Casos de uso
+
+## Caso 1 — Previsao de demanda
+
+**Cenário:** A empresa quer usar seus próprios dados históricos para gerar previsões específicas do negócio.
+
+**Arquitetura sugerida:** Pipeline de ML com SageMaker AI e datasets versionados em S3.
+
+**Por que essa escolha faz sentido:** Há necessidade de modelo customizado e controle do ciclo de vida.
+
+**Armadilha de prova associada:** Escolher Bedrock apenas por ser serviço de IA.
+
+## Caso 2 — Analistas de negócio sem time de DS maduro
+
+**Cenário:** Uma área comercial quer testar rapidamente modelos de previsão sem começar por notebooks.
+
+**Arquitetura sugerida:** Canvas como porta de entrada, com governança e dados organizados.
+
+**Por que essa escolha faz sentido:** O foco aqui é velocidade com menor barreira técnica.
+
+**Armadilha de prova associada:** Achar que no-code dispensa preparo de dados.
+
+## Lab prático
+
+## Escolhendo entre real-time, serverless e batch
+
+Fixar como o padrão de acesso influencia o modo de inferência no SageMaker AI.
+
+## Pré-requisitos
+
+- Ler este módulo.
+- Conhecer os conceitos de treinamento e inferência.
+
+## Passo a passo
+
+1. Defina três cenários: API online, job noturno e uso esporádico.
+2. Associe cada um a real-time, batch ou serverless.
+3. Anote o impacto de latência e custo em cada opção.
+4. Compare se algum cenário poderia ser resolvido por Bedrock em vez de modelo customizado.
+5. Registre a lógica usada para a decisão.
+
+## O que observar
+
+- A melhor opção depende do padrão de uso, não apenas do serviço disponível.
+- Capacidade permanente sem necessidade é fonte comum de custo.
+
+## Custos e limpeza
+
+- Lab pode ser resolvido apenas conceitualmente.
+- Se criar recursos na AWS, encerre ao final.

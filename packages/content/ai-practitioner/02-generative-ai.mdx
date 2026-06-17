@@ -1,0 +1,63 @@
+---
+slug: generative-ai
+title: "Generative AI essentials"
+domain: "Domain 2 - Generative AI"
+order: 2
+estimatedMinutes: 60
+summary: "LLMs, embeddings, tokens, prompt engineering e o ecossistema do Amazon Bedrock com modelos como Claude, Titan e Llama."
+videos:
+  - title: "Amazon Bedrock em 15 minutos"
+    url: "https://www.youtube.com/watch?v=ab3WkqOpBYU"
+resources:
+  - title: "Amazon Bedrock — documentação oficial"
+    url: "https://docs.aws.amazon.com/bedrock/"
+  - title: "Bedrock model catalog"
+    url: "https://aws.amazon.com/bedrock/"
+  - title: "Prompt engineering guide (Anthropic)"
+    url: "https://docs.anthropic.com/claude/docs/intro-to-prompting"
+---
+
+## O que cai neste módulo
+
+Domínio de **~24%** — o segundo de maior peso. Cobre fundamentos de GenAI e Bedrock especificamente.
+
+## Conceitos-chave
+
+- **LLM (Large Language Model)** — modelo treinado em grandes corpora textuais.
+- **Token** — unidade mínima processada por LLMs (≈ 4 caracteres em inglês).
+- **Embedding** — representação vetorial de texto/imagem; base para busca semântica e RAG.
+- **Prompt** — instrução + contexto enviado ao modelo.
+- **Context window** — máximo de tokens (input + output) que cabem em uma chamada.
+- **Temperature / top-p** — controles de aleatoriedade na geração.
+
+## Amazon Bedrock
+
+Serviço **serverless** para chamar Foundation Models via API única.
+
+Famílias disponíveis:
+
+- **Anthropic Claude** — ótimo em raciocínio, instruções longas, código.
+- **Amazon Titan** — modelos da AWS (texto + embeddings + imagem).
+- **Meta Llama** — open-weight, bom custo/benefício.
+- **Mistral, Cohere, AI21, Stability** — outros parceiros.
+
+## Prompt engineering básico
+
+1. **Persona + tarefa + formato** — "Você é um analista. Resuma o texto em 3 bullets..."
+2. **Few-shot** — mostre exemplos antes de pedir a saída.
+3. **Chain-of-thought** — peça para o modelo "pensar passo a passo".
+4. **Output schema** — peça JSON com chaves específicas para parsing.
+
+## GenAI no ciclo de produto
+
+- Chatbots / assistentes (Bedrock + RAG)
+- Sumarização e extração de informação
+- Geração de código (Amazon Q Developer)
+- Busca semântica e recomendação
+
+## Checklist de estudo
+
+- [ ] Sei o que é token, embedding, context window.
+- [ ] Conheço os principais modelos do Bedrock e quando usá-los.
+- [ ] Sei aplicar 3+ técnicas de prompt engineering.
+- [ ] Identifico bons casos de uso para GenAI em produto.

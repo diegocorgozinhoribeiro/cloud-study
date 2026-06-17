@@ -1,0 +1,69 @@
+---
+slug: foundation-models-aplicacoes
+title: "Aplicações de Foundation Models"
+domain: "Domain 3 - Foundation Models"
+order: 3
+estimatedMinutes: 75
+summary: "RAG, fine-tuning, agents e como Amazon Q e SageMaker JumpStart aplicam foundation models em produtos reais."
+videos:
+  - title: "RAG na AWS com Bedrock Knowledge Bases"
+    url: "https://www.youtube.com/watch?v=FQhksZ1iLYI"
+resources:
+  - title: "Bedrock Knowledge Bases (RAG gerenciado)"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html"
+  - title: "Bedrock Agents"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html"
+  - title: "Amazon Q"
+    url: "https://aws.amazon.com/q/"
+  - title: "SageMaker JumpStart"
+    url: "https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart.html"
+---
+
+## O que cai neste módulo
+
+Domínio de **maior peso** (~28%). Foco em como FMs são aplicados na prática.
+
+## RAG (Retrieval-Augmented Generation)
+
+Estratégia para dar ao modelo **conhecimento que ele não tem** sem fine-tuning:
+
+1. Documentos → chunks → embeddings → vector store (ex.: OpenSearch, pgvector).
+2. Query do usuário vira embedding.
+3. Busca os top-K chunks mais similares.
+4. Manda "pergunta + contexto" ao LLM.
+
+Na AWS: **Bedrock Knowledge Bases** automatiza a pipeline.
+
+## Customização de modelos
+
+| Técnica | Quando usar |
+|---|---|
+| **Prompt engineering** | Mudanças rápidas, custo zero de treino |
+| **RAG** | Conhecimento externo, atualizável |
+| **Fine-tuning** | Tom de voz, formato específico, tarefas repetitivas |
+| **Continued pre-training** | Vocabulário de domínio (médico, jurídico) |
+
+## Agents
+
+**Bedrock Agents** — LLM que pode chamar APIs ("function calling") e ler de Knowledge Bases para executar tarefas multi-step.
+
+Fluxo: usuário → agent → plano de ações → chamada de API/lambda → resposta.
+
+## Produtos AWS prontos para usar
+
+- **Amazon Q Developer** — GenAI para desenvolvedores (IDE, CLI).
+- **Amazon Q Business** — assistente corporativo conectado a SaaS.
+- **SageMaker JumpStart** — catálogo de FMs para deploy rápido em endpoints.
+
+## Métricas de avaliação (noções)
+
+- **BLEU / ROUGE** — comparação com referência.
+- **Perplexity** — qualidade preditiva.
+- **Human eval / LLM-as-judge** — padrão em GenAI.
+
+## Checklist de estudo
+
+- [ ] Sei desenhar uma arquitetura de RAG na AWS de cabeça.
+- [ ] Sei diferenciar RAG, fine-tuning e prompt engineering.
+- [ ] Conheço Bedrock Agents, Q Developer e Q Business.
+- [ ] Sei explicar embeddings + vector store em 1 minuto.
